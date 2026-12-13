@@ -29,7 +29,7 @@
 * 💼 Currently pursuing an **Apprenticeship in .NET Development**
 * 💻 Interested in **Full Stack & Backend Development**
 * 🌱 Currently learning **C#, .NET, ASP.NET, SQL & Python**
-* 🔧 Experienced with **HTML, CSS, JavaScript, Bootstrap, React & SQL**
+* 🔧 Experienced with **HTML, CSS, JavaScript, Bootstrap,SQL**
 * 🐍 Familiar with **Python**
 * 🚀 Love building web applications and learning new technologies
 * 🤝 Open to collaborating on interesting **Web Development projects**
@@ -69,13 +69,13 @@ Currently working as a **.NET Development Apprentice**, focusing on:
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,cs" />
+<img src="https://skillicons.dev/icons?i=python,js,cs" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js" />
 </p>
 
 ### ⚙️ Backend Development
@@ -93,7 +93,7 @@ Currently working as a **.NET Development Apprentice**, focusing on:
 ### 🔧 Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vite" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
 
 ---
